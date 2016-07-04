@@ -195,9 +195,7 @@ generateId - append a random number to a text to generate a random id
 <a name="Utils.Other.generateDataForCollectionView"></a>
 
 #### Other.generateDataForCollectionView(segmentData) ⇒ <code>Array</code>
-generateDataForCollectionView - take an array of data for a segment
-transform the datas to put 2 element of the array into 1 row
-array of data and the segment template must have matching key.
+generateDataForCollectionView - take an array of data for a segment and merge the element by pair (obj1, obj2, obj3 become obj1+2, obj3). 
 example : if you want your segment to have 2 label : call them in your segment template lblCat0 and lblCat1
 the array of data needs to have a key call lblCat.
 
